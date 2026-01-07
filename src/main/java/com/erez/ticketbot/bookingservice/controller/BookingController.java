@@ -17,6 +17,7 @@ public class BookingController {
 
     @Autowired
     public BookingController(BookingService bookingService) {
+
         this.bookingService = bookingService;
     }
 

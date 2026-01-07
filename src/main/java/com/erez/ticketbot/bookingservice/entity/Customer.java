@@ -1,33 +1,29 @@
 package com.erez.ticketbot.bookingservice.entity;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+import org.springframework.data.mongodb.core.mapping.Field;
 
-@Entity
+@Document(collection = "customers")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-@Table(name = "customer")
 public class Customer {
 
     @Id
-    private Long id;
+    private String id;
 
-    @Column(name = "name")
+    @Field("name")
     private String name;
 
-    @Column(name = "email")
+    @Field("email")
     private String email;
 
-    @Column(name = "address")
+    @Field("address")
     private String address;
-
-
 }

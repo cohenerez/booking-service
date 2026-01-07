@@ -10,7 +10,7 @@ import org.springframework.context.annotation.Configuration;
 public class OpenApiConfig {
 
     @Bean
-    public OpenAPI inventoryServiceAPI() {
+    public OpenAPI bookingServiceAPI() {
         Info in = new Info().title("Booking Service API").description("Booking Service API By Erez Cohen").version("v1.0.0");
         return new OpenAPI().info(in);
 

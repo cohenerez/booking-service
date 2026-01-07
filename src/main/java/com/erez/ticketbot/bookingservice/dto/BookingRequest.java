@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @Builder
 public class BookingRequest {
 
-    private Long userId;
+    private String userId;
     private Long eventId;
     private Long ticketCount;
 }

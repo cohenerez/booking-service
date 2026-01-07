@@ -12,8 +12,10 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @Builder
 public class BookingResponse {
-    private Long userId;
+    private String userId;
     private Long eventId;
     private Long ticketCount;
     private BigDecimal totalPrice;
+    private String transactionId;
+    private String status;
 }
